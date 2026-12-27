@@ -200,7 +200,7 @@ function App() {
             <div className="hero-card">
               <img
                 id="myImg"
-                 src={portraitImage}
+                 src="./images/myImg.jpg"
                 alt="Portrait of Clinton Meshack"
                 width="420"
                 height="525"
