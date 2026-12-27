@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-main",
+  "version": "1.0.0",
+  "description": "Personal portfolio website built with React, Vite, CSS, and Bootstrap.",
+  "main": "main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  }
+}
