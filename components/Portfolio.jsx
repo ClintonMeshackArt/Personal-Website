@@ -200,7 +200,7 @@ function App() {
             <div className="hero-card">
               <img
                 id="myImg"
-                 src="https://1drv.ms/i/c/e054910f30515886/IQBePLx4f5LrRavQl5gfvzy4AYj_wEYXeJdWzJC-eW0JibU?e=0MtQIm"
+                src="https://tse2.mm.bing.net/th/id/OIP.qQkBQH7xkJs-088IYfrpbQHaFQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
                 alt="Portrait of Clinton Meshack"
                 width="420"
                 height="525"
